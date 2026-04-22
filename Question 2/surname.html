@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="surname.css">
+    <title>African Surnames Blending</title>
+</head>
+<body>
+    <h1>Mr. Surname Blender</h1>
+  
+    <div>
+        <span><label>Surname:</label></span>
+        <input id="surname" type="text" size="20" />
+    </div>
+    
+    <div>
+        <span><label>Font:</label></span>
+        <select id="font">
+            <option>Arial</option>
+            <option>Verdana</option>
+            <option>Times New Roman</option>
+            <option>Comic Sans MS</option>
+        </select>
+    </div>
+
+    <div class="form-row">
+        <label for="color">Color:</label>
+        <select id="color">
+            <option value="black">Black</option>
+            <option value="red">Red</option>
+            <option value="blue">Blue</option>
+            <option value="green">Green</option>
+        </select>
+    </div>
+    
+    <div>
+        <span><label>Position:</label></span>
+        <input type="radio" name="pos" id="sequential" value="seq" checked /> Sequential
+        <input type="radio" name="pos" id="reverse" value="rev" /> Reverse
+        <input type="radio" name="pos" id="random" value="rand" /> Random
+    </div>
+
+
+      <div class="form-row">
+        <label for="fontsize">Font Size:</label>
+        <input id="fontsize" type="number" placeholder="Font size" value="16" />
+    </div>
+
+    <div class="form-row">
+        <label for="colorpicker">Color Picker:</label>
+        <input id="colorpicker" type="color" value="#000000" />
+    </div>
+
+    <div class="form-row">
+        <label for="spacing">Letter Spacing:</label>
+        <input id="spacing" type="range" min="0" max="20" value="0" />
+    </div>
+
+    <div class="form-row">
+        <label for="lettersize">Letter Size:</label>
+        <input id="lettersize" type="range" min="10" max="50" value="20" />
+    </div>
+
+    <div class="form-row">
+     Go:
+    <button id="blend-btn">Blend Now</button>
+    </div>
+    <div id="output"></div>
+  
+    <script src="surname.js"></script>
+</body>
+</html>
