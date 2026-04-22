@@ -1,7 +1,4 @@
-/* cars.css */
-/* Student Number: [Insert your student number here] */
 
-/* General page styling */
 body {
   font-family: Arial, sans-serif;
   background-color: #f9f9f9;
@@ -20,7 +17,6 @@ p {
   color: #555;
 }
 
-/* Car info section */
 #car-info {
   margin: 20px auto;
   padding: 15px;
@@ -43,12 +39,9 @@ p {
   border: 1px solid #aaa;
 }
 
-/* Hidden class for images */
 .hidden {
   display: none;
 }
-
-/* Guess UI section */
 #guess-ui {
   margin-top: 20px;
 }
